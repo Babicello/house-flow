@@ -181,6 +181,7 @@
 
   --content-x-high: #3a3732;
   --content-high: #6b645d;
+  --content-medium: #a69e95;
   --content-active: #342a7b;
   --content-negative: #b90536;
   --content-disabled: rgba(32, 30, 23, 0.2);
@@ -260,6 +261,7 @@
 
   --content-x-high: #d5cfc3;
   --content-high: #a69e95;
+  --content-medium: #8a8279; /* not in the Figma variables export; midpoint of dark high/low */
   --content-active: #d4d7ff;
   --content-negative: #fe677f;
   --content-disabled: rgba(251, 249, 246, 0.2);

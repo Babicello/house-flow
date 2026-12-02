@@ -1,0 +1,10 @@
+/* Figma 1981:49756 — links at x 91, y 125 / 166 (24px line height → 17px gap). */
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 17px;
+  min-height: 100vh;
+  padding: 125px 91px;
+  background: var(--surface-surface);
+}

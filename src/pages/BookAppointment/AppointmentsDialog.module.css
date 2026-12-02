@@ -1,0 +1,55 @@
+/* Figma Modal 1982:59874 is 480 (default width) × 709. */
+.modal {
+  --modal-max-height: 709px;
+}
+
+/* Lives inside Modal's scrolling body; sticky day labels pin to its top edge. */
+.days {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+  align-self: stretch;
+  padding: var(--spacing-4) var(--spacing-5) var(--spacing-6);
+}
+
+.day {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+.dayLabel {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin: 0;
+  padding-block: var(--spacing-1);
+  background: var(--surface-surface);
+  color: var(--content-x-high);
+}
+
+.period {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-2);
+}
+
+/* Part of the day sits above its slots. */
+.periodLabel {
+  margin: 0;
+  padding-block: var(--spacing-1);
+  color: var(--content-medium);
+}
+
+.slots {
+  display: grid;
+  /* 4 × ~104px at the 480px modal width (the 1px modal border leaves 438px, not Figma's 440). */
+  grid-template-columns: repeat(auto-fill, minmax(96px, 1fr));
+  gap: var(--spacing-2);
+}
+
+.slot {
+  width: 100%;
+  /* Keep keyboard-focused chips clear of the sticky day label. */
+  scroll-margin-block: 48px var(--spacing-4);
+}
